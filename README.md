@@ -1,7 +1,6 @@
-<h3 align="center">A passionate developer from Nepal</h3>
 
-# About Me:
-Hi, I am Aaditya Thapa an undergraduate student from Nepal.
+![Aaditya Thapa · Software developer from Nepal](https://sdrhnuxybvxitbwhiuwn.supabase.co/storage/v1/object/sign/aaditya/aaditya.png?token=eyJraWQiOiI2ODMzMzQ1ZC02Y2Y3LTRiMzYtOGY0Ni1hZDRkOWY2ODllNmIiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJhYWRpdHlhL2FhZGl0eWEucG5nIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5ODAzMzk1NCwiZXhwIjoxOTU1NzEzOTU0fQ.ceWJKwfpbU_9RffH3CoUJenOEoWp4gNSmZ8brxi4ZwBmwqbflU3T-EqN3zJNVmEYVYdOudPSBbXsRhniXPa7Zg)
+<h3 align="center">A passionate developer from the Himalayas</h3>
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/aditya.thapa.13) 
